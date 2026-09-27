@@ -94,7 +94,7 @@ interface and application logic to backend services, databases, and APIs.
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Tools">
 </p>
 
 
