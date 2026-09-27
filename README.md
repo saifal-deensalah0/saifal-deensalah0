@@ -4,7 +4,7 @@
 
 <p align="center">
   <img
-    src="./assets/saif-banner.gif"
+    src="./assets/github_photo.png"
     alt="Saif Al-Deen Salah"
     width="100%"
   />
