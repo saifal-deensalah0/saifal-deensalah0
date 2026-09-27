@@ -1,163 +1,295 @@
-<!-- =========================
-     INTRO
-========================= -->
+<!-- ========================================================= -->
+<!-- HERO -->
+<!-- ========================================================= -->
+
+<p align="center">
+  <img
+    src="./assets/saif-banner.gif"
+    alt="Saif Al-Deen Salah"
+    width="100%"
+  />
+</p>
+
+<br>
+
+<h1 align="center">Saif Al-Deen Salah</h1>
+
+<p align="center">
+  <strong>Software Developer · Software Engineering Student</strong>
+</p>
+
+<p align="center">
+  Building practical software, exploring modern technologies,
+  and turning ideas into reliable applications.
+</p>
 
 <p align="center">
   <a href="https://github.com/saifal-deensalah">
-    <img
-      src="YOUR_INTRO_VIDEO_URL"
-      alt="Hi there! I'm Saif Al-Deen Salah"
-      width="100%"
-    />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  &nbsp;
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
 
-<h1 align="center">
-  Hi there! 👋 I'm Saif Al-Deen Salah
-</h1>
-
-<p align="center">
-  <b>Software Engineering Student • Software Developer</b>
-</p>
-
-<p align="center">
-  Building practical software, learning new technologies, and turning ideas into working products.
-</p>
-
-<p align="center">
-  <a href="https://github.com/saifal-deensalah">
-    <img src="https://img.shields.io/github/followers/saifal-deensalah?label=Followers&style=flat" />
-  </a>
-  <a href="https://github.com/saifal-deensalah">
-    <img src="https://img.shields.io/github/stars/saifal-deensalah?label=Stars&style=flat" />
-  </a>
-</p>
+<br>
 
 
-<!-- =========================
-     ABOUT ME
-========================= -->
+<!-- ========================================================= -->
+<!-- ABOUT -->
+<!-- ========================================================= -->
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineering student and developer interested in building
-modern, reliable, and user-focused software.
+I'm a **Software Engineering student and software developer** interested in
+building modern, reliable, and user-focused applications.
 
-My main interests are **software development, full-stack applications,
-mobile development, backend systems, APIs, and databases**.
+My main interests include **full-stack development, mobile applications,
+backend systems, APIs, databases, and software engineering**.
 
-I enjoy understanding how different parts of a software system work together —
-from the user interface and application logic to backend services,
-databases, APIs, and deployment.
+I enjoy working across different layers of a software system — from the
+interface and application logic to backend services, databases, and APIs.
 
 - 🎓 Software Engineering Student at **Al-Zaytoonah University of Jordan**
-- 💻 Software Developer
-- 📱 Interested in Mobile Application Development
-- 🌐 Interested in Web & Full-Stack Development
+- 💻 Software Development
+- 🌐 Web & Full-Stack Development
+- 📱 Mobile Application Development
 - ⚙️ Backend & API Development
-- 🗄️ Database Design & Management
-- 🔧 Software Engineering & System Design
-- 🔐 Exploring Cybersecurity & Application Security
-- 🚀 Always learning, building, and improving
+- 🗄️ Database Design & Development
+- 🧩 Software Architecture & System Design
+- 🔐 Application Security
+- 🚀 Continuous Learning & Building
 
 
-<!-- =========================
-     TECH STACK
-========================= -->
+<!-- ========================================================= -->
+<!-- TECH STACK -->
+<!-- ========================================================= -->
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,java,js,ts,python,dart" />
+  <img src="https://skillicons.dev/icons?i=cs,java,js,ts,python,dart" alt="Programming Languages">
 </p>
 
 ### Frontend & Mobile
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,html,css,flutter" />
+  <img src="https://skillicons.dev/icons?i=angular,html,css,flutter" alt="Frontend and Mobile">
 </p>
 
 ### Backend & APIs
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" alt="Backend">
 </p>
 
 ### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Databases">
 </p>
 
-### Development Tools
+### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" alt="Tools">
 </p>
 
 
-<!-- =========================
-     CURRENTLY LEARNING
-========================= -->
+<!-- ========================================================= -->
+<!-- DEVELOPMENT -->
+<!-- ========================================================= -->
+
+## 🚀 What I Build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🌐 Web Applications
+
+- Frontend applications
+- Responsive interfaces
+- Angular
+- JavaScript / TypeScript
+- REST API integration
+- Backend communication
+
+    </td>
+
+    <td width="50%" valign="top">
+
+### 📱 Mobile Applications
+
+- Flutter applications
+- Cross-platform development
+- API integration
+- Authentication
+- Local data
+- Application architecture
+
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+
+### ⚙️ Backend Systems
+
+- ASP.NET Core
+- Node.js
+- REST APIs
+- Database integration
+- Authentication
+- Server-side development
+
+    </td>
+
+    <td width="50%" valign="top">
+
+### 🧩 Software Engineering
+
+- Clean code
+- System design
+- Database design
+- Testing
+- Debugging
+- Problem solving
+
+    </td>
+  </tr>
+</table>
+
+
+<!-- ========================================================= -->
+<!-- CURRENTLY LEARNING -->
+<!-- ========================================================= -->
 
 ## 📚 Currently Learning
 
-I'm continuously improving my knowledge in:
+I'm continuously expanding my knowledge in:
 
 - Software Architecture & Design
 - Full-Stack Development
-- Backend Development
-- RESTful APIs
-- Database Design
+- Backend Engineering
+- REST API Design
+- Database Engineering
 - Mobile Application Development
-- Clean Code & Software Engineering Practices
 - Testing & Debugging
+- Clean Code & Maintainable Software
 - Secure Software Development
 
 
-<!-- =========================
-     SECURITY
-========================= -->
+<!-- ========================================================= -->
+<!-- SECURITY -->
+<!-- ========================================================= -->
 
 ## 🔐 Security
 
-Alongside software development, I'm also developing my knowledge
-in cybersecurity and application security.
+Security is an additional area I'm exploring alongside software development.
 
-My current areas of interest include:
+My interests include:
 
-- Web Application Security
-- API Security
-- Network Security
-- Penetration Testing
-- Vulnerability Assessment
-- Secure Software Development
+`Web Security` · `API Security` · `Network Security` ·
+`Penetration Testing` · `Secure Development`
 
 
-<!-- =========================
-     WHAT I LIKE TO BUILD
-========================= -->
+<!-- ========================================================= -->
+<!-- DEVELOPMENT PHILOSOPHY -->
+<!-- ========================================================= -->
 
-## 🚀 What I Like to Build
+## 💡 Development Approach
 
-I enjoy working on projects involving:
+<p align="center">
+  <strong>Understand → Design → Build → Test → Improve</strong>
+</p>
 
-- 📱 Mobile Applications
-- 🌐 Web Applications
-- ⚙️ Backend Services
-- 🔌 REST APIs
-- 🗄️ Database-driven Applications
-- 🔐 Secure Applications
-- 🧩 Software Solutions for Real-world Problems
+<p align="center">
+  Good software is not only about writing code.
+  <br>
+  It's about understanding the problem and building a maintainable solution.
+</p>
 
 
-<!-- =========================
-     DEVELOPMENT PHILOSOPHY
-========================= -->
+<!-- ========================================================= -->
+<!-- GITHUB STATS -->
+<!-- ========================================================= -->
 
-## 💡 Development Philosophy
+## 📊 GitHub
 
-```text
-Understand → Design → Build → Test → Improve
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=saifal-deensalah&show_icons=true&hide_border=true&theme=transparent"
+    height="170"
+    alt="Saif's GitHub Stats"
+  />
+
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=saifal-deensalah&layout=compact&hide_border=true&theme=transparent"
+    height="170"
+    alt="Saif's Top Languages"
+  />
+</p>
+
+
+<!-- ========================================================= -->
+<!-- CONTRIBUTIONS -->
+<!-- ========================================================= -->
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=saifal-deensalah&theme=github-compact&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
+</p>
+
+
+<!-- ========================================================= -->
+<!-- CONNECT -->
+<!-- ========================================================= -->
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/saifal-deensalah">
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
+  </a>
+
+  <a href="YOUR_LINKEDIN_URL">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
+
+  <a href="mailto:YOUR_EMAIL">
+    <img
+      src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Email"
+    />
+  </a>
+</p>
+
+
+<!-- ========================================================= -->
+<!-- FOOTER -->
+<!-- ========================================================= -->
+
+<br>
+
+<p align="center">
+  <strong>Code · Build · Learn · Improve</strong>
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my profile.</sub>
+</p>
