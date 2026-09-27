@@ -4,7 +4,7 @@
 
 <p align="center">
   <img
-    src="assets/githib_photo.gif"
+    src="assets/github_photo.gif"
     width="100%"
   />
 </p>
@@ -220,17 +220,11 @@ My interests include:
 ## 📊 GitHub
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=saifal-deensalah&show_icons=true&hide_border=true&theme=transparent"
-    height="170"
-    alt="Saif's GitHub Stats"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=saifal-deensalah&show_icons=true&theme=radical" alt="GitHub Stats" />
+</p>
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=saifal-deensalah&layout=compact&hide_border=true&theme=transparent"
-    height="170"
-    alt="Saif's Top Languages"
-  />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saifal-deensalah&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 
@@ -241,13 +235,8 @@ My interests include:
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=saifal-deensalah&theme=github-compact&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Graph"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saifal-deensalah&theme=react-dark" alt="Contribution Graph" />
 </p>
-
 
 <!-- ========================================================= -->
 <!-- CONNECT -->
