@@ -240,14 +240,21 @@ My interests include:
 
 ## 📈 Contribution Activity
 
+## 📊 GitHub
+
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=saifal-deensalah&theme=github-compact&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Graph"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical" alt="Saif's GitHub Stats" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical" alt="Saif's Top Languages" />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=react-dark" alt="GitHub Contribution Graph" />
+</p>
 
 <!-- ========================================================= -->
 <!-- CONNECT -->
