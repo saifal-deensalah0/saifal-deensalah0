@@ -1,133 +1,90 @@
-# Hi, I'm Saif Al-Deen Salah 👋
+<h1 align="center">Hi 👋, I'm Saif Al-Deen Salah</h1>
+<h3 align="center">Software Engineer in the making → Security Engineer | Pentester | Red Teamer</h3>
 
-### Software Engineer | Full-Stack Developer | Cybersecurity Enthusiast
-
-I'm a Software Engineering student and developer passionate about building reliable, scalable, and user-focused software.
-
-I enjoy working across the stack — from designing user interfaces and developing mobile applications to building APIs, backend systems, and databases. I'm also actively developing my knowledge in cybersecurity, with a particular interest in application security and penetration testing.
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Software Engineering student at **Al-Zaytoonah University of Jordan**
-- 💻 Interested in **Software Engineering, Full-Stack Development, and Application Security**
-- 📱 Building applications with **Flutter**
-- 🌐 Working with **Angular, JavaScript, and modern web technologies**
-- ⚙️ Developing backend applications and APIs with **.NET / ASP.NET Core** and **Node.js**
-- 🔐 Learning **Cybersecurity, Web Security, and Penetration Testing**
-- 🐧 Comfortable working with **Linux and development environments**
-- 🧠 Continuously learning and improving my software engineering skills
-- 🚀 Interested in building practical software and solving real-world problems
-
----
-
-## 🛠️ Technologies & Tools
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,java,js,ts,python,dart" />
-</p>
-
-### Frontend & Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,html,css,flutter" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,postgres,mysql" />
-</p>
-
-### Development & Security
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,postman" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="YOUR_GITHUB_USERNAME" />
 </p>
 
 ---
 
-## 🔐 Cybersecurity
+### 🧠 About Me
 
-Alongside software development, I'm building practical cybersecurity skills through hands-on labs and security-focused learning.
-
-Areas I'm currently exploring include:
-
-- Web Application Security
-- Penetration Testing
-- Network Security
-- Linux Security
-- Vulnerability Assessment
-- Burp Suite
-- Nmap
-- Metasploit
-- OWASP concepts
-- API Security
+- 🎓 Software Engineering student, based in **Amman, Jordan**
+- 🔐 Building my path toward **Security Engineering**, with a focus on **penetration testing** and **red teaming**
+- 🛠️ Currently sharpening skills in offensive security, exploitation techniques, and structured cybersecurity learning paths
+- 📚 Working through hands-on labs and certifications (OSCP / CEH / eJPT track — *edit to match what you're actually doing*)
+- 💬 Ask me about: web app pentesting, network security, CTFs, or Linux internals
+- ⚡ Fun fact: *I break things to learn how to protect them.*
 
 ---
 
-## 📚 Currently Learning
+### 🧰 Tech Stack & Tools
 
-```text
-Software Engineering
-        ↓
-Full-Stack Development
-        ↓
-Backend & API Development
-        ↓
-Application Security
-        ↓
-Cybersecurity & Penetration Testing
+<p align="left">
+  <img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=python" />
+  <img src="https://img.shields.io/badge/-Bash-black?style=flat-square&logo=gnu-bash" />
+  <img src="https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux" />
+  <img src="https://img.shields.io/badge/-Kali%20Linux-black?style=flat-square&logo=kalilinux" />
+  <img src="https://img.shields.io/badge/-Burp%20Suite-black?style=flat-square&logo=burpsuite" />
+  <img src="https://img.shields.io/badge/-Nmap-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/-Wireshark-black?style=flat-square&logo=wireshark" />
+  <img src="https://img.shields.io/badge/-Git-black?style=flat-square&logo=git" />
+  <img src="https://img.shields.io/badge/-C-black?style=flat-square&logo=c" />
+  <img src="https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript" />
+</p>
+
+> *Edit the badge list above to match your real stack — remove/add languages, frameworks, and security tools as needed.*
+
+---
+
+### 🎯 What I'm Working On
+
+```yaml
+- Sharpening penetration testing skills through hands-on labs (TryHackMe / HackTheBox)
+- Building a portfolio of write-ups for CTF challenges and vulnerable machines
+- Studying network security, web app security (OWASP Top 10), and Active Directory attacks
 ```
 
-I'm particularly interested in understanding how software is designed, developed, secured, tested, and deployed as a complete system.
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Link |
+|---|---|---|
+| Project Name | One-line description of what it does and why it matters | [Repo](#) |
+| Project Name | One-line description of what it does and why it matters | [Repo](#) |
+
+> *Replace with your real repos — pick 2–4 that best show your skill level, not everything you've ever pushed.*
 
 ---
 
-## 🎯 Goals
-
-- Build production-quality software
-- Strengthen my software engineering fundamentals
-- Become a stronger full-stack developer
-- Develop advanced application security skills
-- Contribute to meaningful open-source projects
-- Continue building real-world projects and technical experience
-
----
-
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saifal-deensalah&show_icons=true&theme=transparent&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saifal-deensalah&layout=compact&theme=transparent&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=dark" alt="GitHub Streak" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark" alt="Top Languages" />
 </p>
 
 ---
 
-## 📈 GitHub Activity
+### 📫 Connect With Me
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saifal-deensalah&theme=github-compact&hide_border=true" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="https://github.com/saifal-deensalah">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin" />
   </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="mailto:YOUR_EMAIL" target="_blank">
+    <img src="https://img.shields.io/badge/-Email-red?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/YOUR_TWITTER" target="_blank">
+    <img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<p align="center">
-  <i>Building software. Learning security. Improving every day.</i>
-</p>
+<p align="center"><i>"The quieter you become, the more you are able to hear."</i></p>
