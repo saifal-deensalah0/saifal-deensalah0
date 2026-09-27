@@ -4,7 +4,7 @@
 
 <p align="center">
   <img
-    src="assets/github_photo.png"
+    src="assets/githib_photo.gif"
     width="100%"
   />
 </p>
@@ -94,7 +94,7 @@ interface and application logic to backend services, databases, and APIs.
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" alt="Tools">
 </p>
 
 
@@ -240,21 +240,14 @@ My interests include:
 
 ## 📈 Contribution Activity
 
-## 📊 GitHub
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=radical" alt="Saif's GitHub Stats" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=saifal-deensalah&theme=github-compact&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=radical" alt="Saif's Top Languages" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=react-dark" alt="GitHub Contribution Graph" />
-</p>
 
 <!-- ========================================================= -->
 <!-- CONNECT -->
@@ -277,7 +270,7 @@ My interests include:
     />
   </a>
 
-  <a href="mailto:mo.saifhammad26@gmail.com">
+  <a href="mo.saifhammad26@gmail.com">
     <img
       src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Email"
